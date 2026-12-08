@@ -1,0 +1,157 @@
+.claude/launch.json
+  s_a6938289bad6a5::t_919cf5400174d4 1-11
+components.json
+  s_a6938289bad6a5::t_9a0a80b92b8f32 1-25
+index.html
+  s_a6938289bad6a5::t_98977a1b43358e 1-14
+package.json
+  s_a6938289bad6a5::t_b24e45eff64508 1-39
+pnpm-lock.yaml
+  s_a6938289bad6a5::t_d83c0c61f09e97 1-4667
+public/favicon.svg
+  s_a6938289bad6a5::t_4ee27d817fd330 1-7
+src/App.tsx
+  s_a6938289bad6a5::t_924cf8536bf4bb 1-28
+src/app/actions.ts
+  s_a6938289bad6a5::t_a2040287a4adf3 1-58
+src/app/bootstrap.ts
+  s_a6938289bad6a5::t_cef78eef5de9c5 1-11
+src/app/engineRegistry.ts
+  s_a6938289bad6a5::t_9881afec048b99 1-12
+src/app/inputActions.ts
+  s_a6938289bad6a5::t_47026872631b9c 1-6
+src/components/CanvasViewport.tsx
+  s_a6938289bad6a5::t_a6c28148df6c9e 1-91
+src/components/ControlPanel.tsx
+  s_a6938289bad6a5::t_26d8ba33f9ac55 1-210
+src/components/EmptyHint.tsx
+  s_a6938289bad6a5::t_e6547ec26862c7 1-25
+src/components/ExportSection.tsx
+  s_a6938289bad6a5::t_99e7205b87f1ae 1-4
+src/components/InputModeBar.tsx
+  s_a6938289bad6a5::t_c1d14a2089f08b 1-102
+src/components/RasterSection.tsx
+  s_a6938289bad6a5::t_747d7c44538b85 1-4
+src/components/SpectrumChart.tsx
+  s_a6938289bad6a5::t_aa81252e1be3c8 1-4
+src/components/sliderScales.ts
+  s_a6938289bad6a5::t_fe5afcc50b33f1 1-18
+src/components/ui/button.tsx
+  s_a6938289bad6a5::t_63f718081deb51 1-66
+src/components/ui/input.tsx
+  s_a6938289bad6a5::t_becdb9a3570510 1-18
+src/components/ui/label.tsx
+  s_a6938289bad6a5::t_13bf9a768333a1 1-23
+src/components/ui/progress.tsx
+  s_a6938289bad6a5::t_26a59e2c70d3fa 1-28
+src/components/ui/select.tsx
+  s_a6938289bad6a5::t_82f248c7bffd23 1-191
+src/components/ui/separator.tsx
+  s_a6938289bad6a5::t_acd8187b53fe2d 1-25
+src/components/ui/slider.tsx
+  s_a6938289bad6a5::t_2803735d8bffb2 1-56
+src/components/ui/sonner.tsx
+  s_a6938289bad6a5::t_6b7a16190b8a5c 1-45
+src/components/ui/switch.tsx
+  s_a6938289bad6a5::t_51c03973b243a2 1-32
+src/components/ui/toggle-group.tsx
+  s_a6938289bad6a5::t_d40888713bfa59 1-89
+src/components/ui/toggle.tsx
+  s_a6938289bad6a5::t_8c479e09aef738 1-44
+src/components/ui/tooltip.tsx
+  s_a6938289bad6a5::t_abe8f6369262a2 1-54
+src/components/useKeyboardShortcuts.ts
+  s_a6938289bad6a5::t_1f9621c8d10e70 1-76
+src/domain/constants.ts
+  s_a6938289bad6a5::t_0a0a89d39396eb 1-16
+src/domain/fft.test.ts
+  s_a6938289bad6a5::t_248c6c744312b2 1-45
+src/domain/fft.ts
+  s_a6938289bad6a5::t_63dc6aa267b5e8 1-76
+src/domain/geometry.ts
+  s_a6938289bad6a5::t_a9ca68ad3b677b 1-40
+src/domain/pathJoin.test.ts
+  s_a6938289bad6a5::t_f2b9e11851d397 1-113
+src/domain/pathJoin.ts
+  s_a6938289bad6a5::t_68e39ded472c84 1-97
+src/domain/pipeline.ts
+  s_a6938289bad6a5::t_7d4af02fd3ad0f 1-16
+src/domain/reconstruct.ts
+  s_a6938289bad6a5::t_ea93a8c9cdafcb 1-126
+src/domain/resample.test.ts
+  s_a6938289bad6a5::t_f4cca1c0827c80 1-113
+src/domain/resample.ts
+  s_a6938289bad6a5::t_d8d934820a6246 1-52
+src/domain/shareCodec.test.ts
+  s_a6938289bad6a5::t_1a0e637f385f3c 1-62
+src/domain/shareCodec.ts
+  s_a6938289bad6a5::t_596adc469ad3d1 1-213
+src/domain/smoothing.ts
+  s_a6938289bad6a5::t_e755da217b0bc8 1-36
+src/domain/spectrum.test.ts
+  s_a6938289bad6a5::t_07dac866d82e34 1-154
+src/domain/spectrum.ts
+  s_a6938289bad6a5::t_c8b895ac73d3ac 1-63
+src/domain/types.ts
+  s_a6938289bad6a5::t_cc2a52e549eb00 1-56
+src/index.css
+  s_a6938289bad6a5::t_efe8d00ff4f165 1-138
+src/lib/utils.ts
+  s_a6938289bad6a5::t_313dc34d4047ca 1
+src/main.tsx
+  s_a6938289bad6a5::t_928e7f67529ff0 1-10
+src/presets/bezier.ts
+  s_a6938289bad6a5::t_ba9c862e78e4c9 1-28
+src/presets/data/pi.ts
+  s_a6938289bad6a5::t_8974c339a3aa36 1-24
+src/presets/defaultPaths.ts
+  s_a6938289bad6a5::t_565e7d75e6eef3 1-23
+src/processing/freehand.ts
+  s_a6938289bad6a5::t_50b2528b18ff02 1-29
+src/processing/raster/types.ts
+  s_a6938289bad6a5::t_312587e23edb3e 1-23
+src/renderer/CanvasEngine.ts
+  s_a6938289bad6a5::t_253eea520a2e56 1-241
+src/renderer/camera.ts
+  s_a6938289bad6a5::t_877e2262ae6139 1-60
+src/renderer/drawEpicycles.ts
+  s_a6938289bad6a5::t_8634379af990e2 1-98
+src/renderer/drawOverlay.ts
+  s_a6938289bad6a5::t_1007ad3174ee07 1-78
+src/renderer/drawTrail.ts
+  s_a6938289bad6a5::t_8873d1f8e8d17e 1-158
+src/renderer/layout.ts
+  s_a6938289bad6a5::t_0f3bda2b2eaaf0 1-80
+src/renderer/scene.ts
+  s_a6938289bad6a5::t_1a4ac041ef0678 1-107
+src/renderer/theme.ts
+  s_a6938289bad6a5::t_4fac38285dfd00 1-19
+src/store/fourierStore.ts
+  s_a6938289bad6a5::t_fdf5d099c40615 1-152
+src/store/useFourierStore.ts
+  s_a6938289bad6a5::t_e6b9bdd498f5ed 1-7
+tsconfig.app.json
+  s_a6938289bad6a5::t_77b738173dc60d 1-29
+tsconfig.json
+  s_a6938289bad6a5::t_e10a6afe40e56e 1-9
+tsconfig.node.json
+  s_a6938289bad6a5::t_26f2b0466f60c9 1-22
+vite.config.ts
+  s_a6938289bad6a5::t_9a93627b035bb3 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "fb42d41bd8b7618f3143aa027260bba03a1925bb",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
