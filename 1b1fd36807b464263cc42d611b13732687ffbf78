@@ -1,0 +1,23 @@
+.gitattributes
+  s_a6938289bad6a5::t_f4c17bd707fdc3 1-4
+.gitignore
+  s_a6938289bad6a5::t_a4a2a6cbf099b9 1-11
+docs/SDD.md
+  s_a6938289bad6a5::t_1b718e341824f7 1-439
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "f318c7a5ac248bf4a9dc5036f8f67aa33c178ea2",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
