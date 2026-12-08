@@ -1,0 +1,45 @@
+src/App.tsx
+  s_a6938289bad6a5::t_36c989031c122c 9,14,26-30
+src/app/inputActions.ts
+  s_a6938289bad6a5::t_77463845538aae 2-6,8-18,20-112
+src/components/RasterSection.tsx
+  s_a6938289bad6a5::t_572907e4598b13 1-16,18-92
+src/components/useGlobalInput.ts
+  s_a6938289bad6a5::t_f83482f97dab0c 1-52
+src/processing/imageDecode.ts
+  s_a6938289bad6a5::t_5dc1600fc85e97 1-22
+src/processing/raster/binarize.ts
+  s_a6938289bad6a5::t_e4a4905ae31d81 1-24
+src/processing/raster/grayscale.ts
+  s_a6938289bad6a5::t_538fa003297ca4 1-77
+src/processing/raster/mooreTracer.ts
+  s_a6938289bad6a5::t_4ff44f5cf7712e 1-140
+src/processing/raster/raster.test.ts
+  s_a6938289bad6a5::t_4579084e823322 1-123
+src/processing/raster/rasterPipeline.ts
+  s_a6938289bad6a5::t_b9687744015a01 1-70
+src/processing/raster/skeleton.ts
+  s_a6938289bad6a5::t_1a7f68ec80439f 1-121
+src/processing/svg/subpaths.test.ts
+  s_a6938289bad6a5::t_3ae931e5aaeb6e 1-40
+src/processing/svg/subpaths.ts
+  s_a6938289bad6a5::t_c885074496c088 1-143
+src/processing/svg/svgParser.ts
+  s_a6938289bad6a5::t_27db01acdbc533 1-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "7f276d4a225de46beef08916c79c6208efc17309",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
