@@ -1,0 +1,244 @@
+src/main.tsx
+  s_a6938289bad6a5::t_928e7f67529ff0 1-10
+src/renderer/theme.ts
+  s_a6938289bad6a5::t_4fac38285dfd00 1-19
+src/export/videoExporter.ts
+  s_a6938289bad6a5::t_c75f2aec8d18bc 1-14,16-53,55-66,68-76,78-80,82-104
+  s_a6938289bad6a5::t_4802ef28cbbc05 54,77
+  s_a6938289bad6a5::t_4b39fca3c4d4eb 15,67,81
+src/components/sliderScales.ts
+  s_a6938289bad6a5::t_fe5afcc50b33f1 1-18
+src/renderer/camera.ts
+  s_a6938289bad6a5::t_58aa0837137e75 11-14,18,22-25,34,49,61
+  s_a6938289bad6a5::t_877e2262ae6139 1-10,15-17,19-21,26-33,35-48,50-60,62-68
+.gitignore
+  s_a6938289bad6a5::t_a4a2a6cbf099b9 1-11
+src/components/SpectrumChart.tsx
+  s_a6938289bad6a5::t_6d0aefd0285b23 1-7,9-48
+  s_a6938289bad6a5::t_aa81252e1be3c8 8,49
+package.json
+  s_a6938289bad6a5::t_b24e45eff64508 1-5,7-12,16-36,38-43
+  s_a6938289bad6a5::t_9044956ac0c1fc 6,13-15,37
+src/presets/bezier.ts
+  s_a6938289bad6a5::t_ba9c862e78e4c9 1-28
+components.json
+  s_a6938289bad6a5::t_9a0a80b92b8f32 1-25
+src/store/useFourierStore.ts
+  s_a6938289bad6a5::t_e6b9bdd498f5ed 1-7
+src/components/ExportSection.tsx
+  s_a6938289bad6a5::t_402bc15d0ddf51 1,11,16-17,22-31,37
+  s_a6938289bad6a5::t_6f2d529a28ce82 2-10,13-15,18-21,32-36,38-56
+  s_a6938289bad6a5::t_99e7205b87f1ae 12,57
+src/processing/svg/subpaths.test.ts
+  s_a6938289bad6a5::t_3ae931e5aaeb6e 1-40
+src/processing/raster/raster.test.ts
+  s_a6938289bad6a5::t_4579084e823322 1-123
+src/components/useKeyboardShortcuts.ts
+  s_a6938289bad6a5::t_e6d2686eacdc88 12-13,37-39,66-68
+  s_a6938289bad6a5::t_1f9621c8d10e70 1-11,14-36,40-65,69-81
+src/lib/utils.ts
+  s_a6938289bad6a5::t_313dc34d4047ca 1
+src/components/ui/select.tsx
+  s_a6938289bad6a5::t_82f248c7bffd23 1-191
+src/domain/spectrum.test.ts
+  s_a6938289bad6a5::t_07dac866d82e34 1-154
+src/app/inputActions.ts
+  s_a6938289bad6a5::t_47026872631b9c 1,7,19,113
+  s_a6938289bad6a5::t_77463845538aae 2-6,8-18,20-112
+src/domain/pipeline.ts
+  s_a6938289bad6a5::t_7d4af02fd3ad0f 1-16
+src/components/EmptyHint.tsx
+  s_a6938289bad6a5::t_e6547ec26862c7 1-25
+.claude/launch.json
+  s_a6938289bad6a5::t_919cf5400174d4 1-11
+src/components/ui/slider.tsx
+  s_a6938289bad6a5::t_2803735d8bffb2 1-56
+src/renderer/drawSpectrum.ts
+  s_a6938289bad6a5::t_61e485d7799537 1-88
+scripts/extract-poland.mjs
+  s_a6938289bad6a5::t_c930f2ed03b0d8 1-36
+tsconfig.json
+  s_a6938289bad6a5::t_e10a6afe40e56e 1-9
+vite.config.ts
+  s_a6938289bad6a5::t_9a93627b035bb3 1-22
+src/presets/defaultPaths.ts
+  s_a6938289bad6a5::t_565e7d75e6eef3 1-10,21-28,30-33
+  s_a6938289bad6a5::t_77be1a9396be90 11-20,29
+src/renderer/scene.ts
+  s_a6938289bad6a5::t_1a4ac041ef0678 1,3-7,9,11-12,15-16,19-23,26-37,40-66,76-88,90-97,121-143,145-147
+  s_a6938289bad6a5::t_a0715463a417da 2,24-25,38-39,67-68,144
+  s_a6938289bad6a5::t_39b9adc5401556 8,10,13-14,17-18,69-75,89,98-120
+pnpm-lock.yaml
+  s_a6938289bad6a5::t_bc1d0a74f017fe 63-65,1958-1961,4207-4208
+  s_a6938289bad6a5::t_d83c0c61f09e97 1-62,66-1957,1962-4206,4209-4676
+src/renderer/drawOverlay.ts
+  s_a6938289bad6a5::t_1007ad3174ee07 2-5,8-9,12-13,17-20,22-23,26-30,39-40,45-47,49-51,101-103,107-110
+  s_a6938289bad6a5::t_1c5908bb3204e5 1,6-7,10-11,14-16,21,24-25,31-38,41-44,48,52-100,104-106
+src/components/ui/input.tsx
+  s_a6938289bad6a5::t_becdb9a3570510 1-18
+src/domain/reconstruct.ts
+  s_a6938289bad6a5::t_ea93a8c9cdafcb 1-126
+src/domain/pathJoin.ts
+  s_a6938289bad6a5::t_68e39ded472c84 1-97
+src/components/ui/tooltip.tsx
+  s_a6938289bad6a5::t_abe8f6369262a2 1-54
+src/renderer/staticLayer.ts
+  s_a6938289bad6a5::t_ca82e0f5796864 1-52
+src/store/fourierStore.ts
+  s_a6938289bad6a5::t_fdf5d099c40615 1-46,49-71,74-108,110-146,149-159
+  s_a6938289bad6a5::t_3f88f2ecf1e017 47-48,72-73,109,147-148
+src/domain/formula.test.ts
+  s_a6938289bad6a5::t_efb4ae24cdb8e4 1-151
+src/domain/fft.ts
+  s_a6938289bad6a5::t_63dc6aa267b5e8 1-76
+src/processing/raster/rasterPipeline.ts
+  s_a6938289bad6a5::t_b9687744015a01 1-70
+src/export/support.ts
+  s_a6938289bad6a5::t_0cda04ead6de6c 1-4
+src/app/exportActions.ts
+  s_a6938289bad6a5::t_04ad4e983c6cfa 1-51
+src/presets/data/pi.ts
+  s_a6938289bad6a5::t_8974c339a3aa36 1-24
+src/components/ui/separator.tsx
+  s_a6938289bad6a5::t_acd8187b53fe2d 1-25
+src/renderer/drawEpicycles.ts
+  s_a6938289bad6a5::t_8634379af990e2 1-98
+scripts/extract-treble-clef.mjs
+  s_a6938289bad6a5::t_9c6ccc13e429ca 1-89
+src/app/bootstrap.ts
+  s_a6938289bad6a5::t_cef78eef5de9c5 1-2,4-6,8-10,13
+  s_a6938289bad6a5::t_74d6bf83cbbcba 3,7,11-12
+src/processing/imageDecode.ts
+  s_a6938289bad6a5::t_5dc1600fc85e97 1-22
+src/domain/types.ts
+  s_a6938289bad6a5::t_cc2a52e549eb00 1-56
+.gitattributes
+  s_a6938289bad6a5::t_f4c17bd707fdc3 1-4
+src/processing/raster/skeleton.ts
+  s_a6938289bad6a5::t_1a7f68ec80439f 1-121
+tsconfig.node.json
+  s_a6938289bad6a5::t_26f2b0466f60c9 1-22
+src/processing/raster/types.ts
+  s_a6938289bad6a5::t_312587e23edb3e 1-23
+src/presets/data/poland.ts
+  s_a6938289bad6a5::t_b9721ca357e9e3 1-7
+src/app/engineRegistry.ts
+  s_a6938289bad6a5::t_9881afec048b99 1-12
+src/index.css
+  s_a6938289bad6a5::t_efe8d00ff4f165 1-132,139-144
+  s_a6938289bad6a5::t_05e25639467533 133-138
+src/components/CanvasViewport.tsx
+  s_a6938289bad6a5::t_a6c28148df6c9e 1-91
+src/components/ui/toggle.tsx
+  s_a6938289bad6a5::t_8c479e09aef738 1-44
+src/domain/formula.ts
+  s_a6938289bad6a5::t_eed29e572ac336 1-158
+src/components/RasterSection.tsx
+  s_a6938289bad6a5::t_572907e4598b13 1-16,18-92
+  s_a6938289bad6a5::t_747d7c44538b85 17,93
+src/processing/raster/mooreTracer.ts
+  s_a6938289bad6a5::t_4ff44f5cf7712e 1-140
+src/presets/data/trebleClef.ts
+  s_a6938289bad6a5::t_7659b87eacfa7d 1-7
+src/components/InputModeBar.tsx
+  s_a6938289bad6a5::t_c1d14a2089f08b 1-102
+src/processing/freehand.ts
+  s_a6938289bad6a5::t_50b2528b18ff02 1-29
+src/processing/raster/grayscale.ts
+  s_a6938289bad6a5::t_538fa003297ca4 1-77
+src/components/ui/label.tsx
+  s_a6938289bad6a5::t_13bf9a768333a1 1-23
+src/components/FormulaPanel.tsx
+  s_a6938289bad6a5::t_84c1607bfed279 1-128
+src/components/ui/toggle-group.tsx
+  s_a6938289bad6a5::t_d40888713bfa59 1-89
+src/domain/pathJoin.test.ts
+  s_a6938289bad6a5::t_f2b9e11851d397 1-113
+src/processing/raster/binarize.ts
+  s_a6938289bad6a5::t_e4a4905ae31d81 1-24
+src/processing/svg/svgParser.ts
+  s_a6938289bad6a5::t_27db01acdbc533 1-116
+src/renderer/layout.ts
+  s_a6938289bad6a5::t_0f3bda2b2eaaf0 1-80
+src/components/ui/button.tsx
+  s_a6938289bad6a5::t_63f718081deb51 1-66
+src/domain/spectrum.ts
+  s_a6938289bad6a5::t_c8b895ac73d3ac 1-63
+src/domain/shareCodec.test.ts
+  s_a6938289bad6a5::t_1a0e637f385f3c 1-62
+src/components/ui/sonner.tsx
+  s_a6938289bad6a5::t_6b7a16190b8a5c 1-45
+src/processing/svg/subpaths.ts
+  s_a6938289bad6a5::t_c885074496c088 1-143
+src/domain/resample.test.ts
+  s_a6938289bad6a5::t_f4cca1c0827c80 1-113
+src/domain/shareCodec.ts
+  s_a6938289bad6a5::t_596adc469ad3d1 1-213
+.github/workflows/deploy.yml
+  s_a6938289bad6a5::t_d2fa8ebf12bbc9 1-49
+src/domain/constants.ts
+  s_a6938289bad6a5::t_0a0a89d39396eb 1-16
+src/domain/resample.ts
+  s_a6938289bad6a5::t_d8d934820a6246 1-52
+src/components/ControlPanel.tsx
+  s_a6938289bad6a5::t_26d8ba33f9ac55 1-210
+src/app/shareActions.ts
+  s_a6938289bad6a5::t_20f75cbceee3d1 1-52
+src/app/actions.ts
+  s_a6938289bad6a5::t_a2040287a4adf3 1-58
+src/components/ui/progress.tsx
+  s_a6938289bad6a5::t_26a59e2c70d3fa 1-28
+src/components/useGlobalInput.ts
+  s_a6938289bad6a5::t_f83482f97dab0c 1-52
+docs/SDD.md
+  s_a6938289bad6a5::t_fba3ab7c81ab65 71,93,104,115-116,236-251,304-305,317-321,371-375,377-378,420-421,476
+  s_a6938289bad6a5::t_1b718e341824f7 1-62,64,67-68,70,73-85,88,94-97,108,111,113,117-119,121-235,252-296,300-303,306-316,322-359,361-370,376,379-419,422-428,431-475,477-490
+  s_a6938289bad6a5::t_fd26bb3dfb7eb0 63,65-66,69,72,86-87,89-92,98-103,105-107,109-110,112,114,120,360,429-430
+  s_a6938289bad6a5::t_2b14a666996477 297-299
+public/favicon.svg
+  s_a6938289bad6a5::t_4ee27d817fd330 1-7
+src/app/formulaActions.ts
+  s_a6938289bad6a5::t_05b3e920901fe3 1-29
+index.html
+  s_a6938289bad6a5::t_98977a1b43358e 1-14
+src/App.tsx
+  s_a6938289bad6a5::t_36c989031c122c 10,15,28-32
+  s_a6938289bad6a5::t_f9f056e75937a0 6,26
+  s_a6938289bad6a5::t_924cf8536bf4bb 1-5,7-9,11-14,16-25,27,33-37
+src/domain/fft.test.ts
+  s_a6938289bad6a5::t_248c6c744312b2 1-45
+src/domain/geometry.ts
+  s_a6938289bad6a5::t_a9ca68ad3b677b 1-40
+src/renderer/drawTrail.ts
+  s_a6938289bad6a5::t_8873d1f8e8d17e 1-40,44,55-58,60-65,67,81-180
+  s_a6938289bad6a5::t_5b209b6acb7cb8 41-43,45-54,59,66,68-80
+src/domain/smoothing.ts
+  s_a6938289bad6a5::t_e755da217b0bc8 1-36
+tsconfig.app.json
+  s_a6938289bad6a5::t_77b738173dc60d 1-29
+src/components/ui/switch.tsx
+  s_a6938289bad6a5::t_51c03973b243a2 1-32
+README.md
+  s_a6938289bad6a5::t_1e4fb6753059de 1-12,15-27,29-71
+  s_a6938289bad6a5::t_ea1e5ce5300858 13-14,28
+src/renderer/CanvasEngine.ts
+  s_a6938289bad6a5::t_01492b146025fc 16,46,246-247
+  s_a6938289bad6a5::t_253eea520a2e56 1-15,17-20,23-37,39-45,47-146,149-161,167-174,176-240,242-245,248-250
+  s_a6938289bad6a5::t_4604748216c532 21-22,38,147-148,162-166,175,241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "1b1fd36807b464263cc42d611b13732687ffbf78",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
