@@ -1,0 +1,29 @@
+docs/SDD.md
+  s_a6938289bad6a5::t_2b14a666996477 278-280
+src/export/videoExporter.ts
+  s_a6938289bad6a5::t_4b39fca3c4d4eb 15,67,81
+src/renderer/CanvasEngine.ts
+  s_a6938289bad6a5::t_01492b146025fc 16,44,241-242
+src/renderer/drawTrail.ts
+  s_a6938289bad6a5::t_5b209b6acb7cb8 41-43,45-54,59,66,68-80
+src/renderer/scene.ts
+  s_a6938289bad6a5::t_39b9adc5401556 7,9,12-13,16-17,62-69,83,92-114
+src/renderer/staticLayer.ts
+  s_a6938289bad6a5::t_ca82e0f5796864 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "a3e01b2766734b2fdaec099be5ab547652ee68ff",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
