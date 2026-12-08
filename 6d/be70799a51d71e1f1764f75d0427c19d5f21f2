@@ -1,0 +1,53 @@
+.github/workflows/deploy.yml
+  s_a6938289bad6a5::t_d2fa8ebf12bbc9 1-49
+README.md
+  s_a6938289bad6a5::t_1e4fb6753059de 1-68
+docs/SDD.md
+  s_a6938289bad6a5::t_fd26bb3dfb7eb0 63,65-66,69,71,85-86,88-91,97-105,107-108,110,112-113,117,334,396-397
+package.json
+  s_a6938289bad6a5::t_9044956ac0c1fc 6,13-15,37
+pnpm-lock.yaml
+  s_a6938289bad6a5::t_bc1d0a74f017fe 63-65,1958-1961,4207-4208
+scripts/extract-poland.mjs
+  s_a6938289bad6a5::t_c930f2ed03b0d8 1-36
+scripts/extract-treble-clef.mjs
+  s_a6938289bad6a5::t_9c6ccc13e429ca 1-89
+src/app/bootstrap.ts
+  s_a6938289bad6a5::t_74d6bf83cbbcba 3,7,11-12
+src/app/exportActions.ts
+  s_a6938289bad6a5::t_04ad4e983c6cfa 1-51
+src/app/shareActions.ts
+  s_a6938289bad6a5::t_20f75cbceee3d1 1-52
+src/components/ExportSection.tsx
+  s_a6938289bad6a5::t_6f2d529a28ce82 1-11,13-43
+src/components/SpectrumChart.tsx
+  s_a6938289bad6a5::t_6d0aefd0285b23 1-7,9-48
+src/export/support.ts
+  s_a6938289bad6a5::t_0cda04ead6de6c 1-4
+src/export/videoExporter.ts
+  s_a6938289bad6a5::t_c75f2aec8d18bc 1-101
+src/presets/data/poland.ts
+  s_a6938289bad6a5::t_b9721ca357e9e3 1-7
+src/presets/data/trebleClef.ts
+  s_a6938289bad6a5::t_7659b87eacfa7d 1-7
+src/presets/defaultPaths.ts
+  s_a6938289bad6a5::t_77be1a9396be90 11-20,29
+src/renderer/drawSpectrum.ts
+  s_a6938289bad6a5::t_61e485d7799537 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "6dbe70799a51d71e1f1764f75d0427c19d5f21f2",
+  "prompts": {},
+  "sessions": {
+    "s_a6938289bad6a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fff730c-5e54-4194-b8c0-c311c6fc7e09",
+        "model": "unknown"
+      },
+      "human_author": "Karol Angrys <karol.angrys@comarch.com>"
+    }
+  }
+}
